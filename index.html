@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Forma Studio crea esperienze digitali essenziali, audaci e memorabili."
+    />
+    <title>Forma Studio — Idee in movimento</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      body {
+        font-family: "DM Sans", sans-serif;
+      }
+
+      h1,
+      h2,
+      h3 {
+        font-family: "Space Grotesk", sans-serif;
+      }
+    </style>
+  </head>
+  <body class="bg-[#f3f2ed] text-[#171815] antialiased">
+    <!-- Schermata di caricamento -->
+    <div
+      id="loader"
+      class="fixed inset-0 z-50 flex flex-col items-center justify-center bg-[#171815] text-[#f3f2ed] transition-opacity duration-700"
+      role="status"
+      aria-label="Caricamento della pagina"
+    >
+      <span class="font-['Space_Grotesk'] text-2xl font-bold tracking-tight">forma<span class="text-[#b8f34a]">.</span></span>
+      <span class="mt-5 text-xs uppercase tracking-[0.3em] text-white/55">Idee in movimento</span>
+      <span class="mt-8 h-px w-20 overflow-hidden bg-white/20">
+        <span class="block h-full w-full origin-left animate-pulse bg-[#b8f34a]"></span>
+      </span>
+    </div>
+
+    <!-- Tracciato SVG: il disegno segue lo scroll in entrambe le direzioni -->
+    <main id="page-content" class="relative overflow-hidden">
+      <svg
+        class="pointer-events-none absolute inset-0 z-0 h-full w-full"
+        viewBox="0 0 100 3000"
+        preserveAspectRatio="none"
+        aria-hidden="true"
+      >
+        <path
+          id="scroll-line"
+          d="M 86 -30 C 58 110 94 230 52 365 S 12 600 65 760 S 94 970 46 1125 S 14 1340 66 1510 S 96 1730 46 1880 S 11 2100 62 2260 S 93 2475 38 2650 S 8 2820 52 3030"
+          fill="none"
+          stroke="#91c934"
+          stroke-width="0.7"
+        />
+      </svg>
+
+      <!-- Sezione 1: apertura -->
+      <section id="home" class="relative z-10 flex min-h-screen flex-col px-6 pb-12 pt-6 sm:px-10 lg:px-16">
+        <header class="flex items-center justify-between">
+          <a href="#home" class="font-['Space_Grotesk'] text-2xl font-bold tracking-[-0.08em]" aria-label="Forma Studio, home">
+            forma<span class="text-[#85b92c]">.</span>
+          </a>
+          <nav aria-label="Navigazione principale" class="flex items-center gap-5 text-xs font-medium sm:gap-9 sm:text-sm">
+            <a class="transition-colors hover:text-[#78a92a]" href="#work">Progetti</a>
+            <a class="transition-colors hover:text-[#78a92a]" href="#about">Studio</a>
+            <a class="rounded-full border border-[#171815]/30 px-4 py-2 transition-colors hover:border-[#171815] hover:bg-[#171815] hover:text-white sm:px-5" href="#contact">Parliamone <span aria-hidden="true">↗</span></a>
+          </nav>
+        </header>
+
+        <div class="mx-auto flex w-full max-w-[1440px] flex-1 flex-col justify-center py-20">
+          <p class="mb-6 flex items-center gap-3 text-[10px] font-semibold uppercase tracking-[0.28em] text-[#62645d] sm:text-xs">
+            <span class="h-2 w-2 rounded-full bg-[#91c934]"></span>
+            Studio creativo indipendente · Italia
+          </p>
+          <h1 class="reveal-title max-w-6xl text-[clamp(3.75rem,11vw,10rem)] font-medium leading-[0.86] tracking-[-0.09em]">
+            Idee forti.<br />
+            <span class="text-[#85877f]">Esperienze</span><br />
+            che restano<span class="text-[#91c934]">.</span>
+          </h1>
+          <div class="mt-12 flex flex-col gap-8 sm:mt-16 sm:flex-row sm:items-end sm:justify-between">
+            <p class="max-w-sm text-base leading-relaxed text-[#5b5d56] sm:text-lg">
+              Diamo forma a identità e spazi digitali con design, movimento e un pizzico di coraggio.
+            </p>
+            <a href="#work" class="group inline-flex w-fit items-center gap-4 text-xs font-semibold uppercase tracking-[0.2em]">
+              Scopri il nostro lavoro
+              <span class="flex h-11 w-11 items-center justify-center rounded-full border border-[#171815]/30 text-lg transition-all duration-300 group-hover:border-[#171815] group-hover:bg-[#171815] group-hover:text-white group-hover:translate-y-1" aria-hidden="true">↓</span>
+            </a>
+          </div>
+        </div>
+        <div class="flex items-center justify-between border-t border-[#171815]/15 pt-4 text-[10px] uppercase tracking-[0.2em] text-[#74766f]">
+          <span>Design · Direzione creativa · Digital</span>
+          <span class="hidden sm:block">Scorri per esplorare</span>
+          <span>01 — 03</span>
+        </div>
+      </section>
+
+      <!-- Sezione 2: progetti, con due immagini -->
+      <section id="work" class="relative z-10 px-6 py-24 sm:px-10 sm:py-32 lg:px-16">
+        <div class="mx-auto max-w-[1440px]">
+          <div class="mb-12 flex flex-col justify-between gap-6 sm:mb-16 sm:flex-row sm:items-end">
+            <div>
+              <p class="mb-4 text-[10px] font-semibold uppercase tracking-[0.28em] text-[#74766f]">01 / Lavori selezionati</p>
+              <h2 class="reveal-title text-5xl font-medium leading-[0.95] tracking-[-0.07em] sm:text-7xl lg:text-8xl">Fatti per<br class="sm:hidden" /> farsi notare<span class="text-[#91c934]">.</span></h2>
+            </div>
+            <p class="max-w-xs text-sm leading-relaxed text-[#5b5d56] sm:pb-2 sm:text-base">Due idee, due mondi. La stessa voglia di creare qualcosa di inaspettato.</p>
+          </div>
+
+          <div class="grid gap-6 md:grid-cols-2 md:gap-8">
+            <a href="#contact" class="group block">
+              <div class="relative aspect-[4/3] overflow-hidden bg-[#d7d8d0]">
+                <img
+                  src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=1400&q=85"
+                  alt="Architettura contemporanea dalle forme pulite"
+                  class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+                  loading="lazy"
+                />
+                <span class="absolute left-5 top-5 rounded-full bg-[#f3f2ed] px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.18em]">Identità · Digitale</span>
+                <span class="absolute bottom-5 right-5 flex h-11 w-11 items-center justify-center rounded-full bg-[#b8f34a] text-xl transition-transform duration-300 group-hover:rotate-45" aria-hidden="true">↗</span>
+              </div>
+              <div class="flex items-start justify-between border-b border-[#171815]/20 py-5">
+                <div>
+                  <h3 class="text-2xl font-medium tracking-[-0.05em] sm:text-3xl">Casa Forma</h3>
+                  <p class="mt-1 text-sm text-[#74766f]">Un nuovo punto di vista sull'abitare</p>
+                </div>
+                <span class="pt-1 text-xs text-[#74766f]">2025</span>
+              </div>
+            </a>
+
+            <a href="#contact" class="group block md:mt-20">
+              <div class="relative aspect-[4/3] overflow-hidden bg-[#d7d8d0]">
+                <img
+                  src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1400&q=85"
+                  alt="Spazio di lavoro luminoso con arredi essenziali"
+                  class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+                  loading="lazy"
+                />
+                <span class="absolute left-5 top-5 rounded-full bg-[#f3f2ed] px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.18em]">Strategia · Web</span>
+                <span class="absolute bottom-5 right-5 flex h-11 w-11 items-center justify-center rounded-full bg-[#b8f34a] text-xl transition-transform duration-300 group-hover:rotate-45" aria-hidden="true">↗</span>
+              </div>
+              <div class="flex items-start justify-between border-b border-[#171815]/20 py-5">
+                <div>
+                  <h3 class="text-2xl font-medium tracking-[-0.05em] sm:text-3xl">Studio Lume</h3>
+                  <p class="mt-1 text-sm text-[#74766f]">Un luogo di lavoro con una nuova energia</p>
+                </div>
+                <span class="pt-1 text-xs text-[#74766f]">2024</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sezione 3: studio e contatto -->
+      <section id="about" class="relative z-10 bg-[#171815] px-6 py-24 text-[#f3f2ed] sm:px-10 sm:py-32 lg:px-16">
+        <div class="mx-auto grid max-w-[1440px] gap-14 lg:grid-cols-[1.2fr_0.8fr] lg:gap-20">
+          <div>
+            <p class="mb-6 text-[10px] font-semibold uppercase tracking-[0.28em] text-white/50">02 / Il nostro approccio</p>
+            <h2 class="reveal-title max-w-4xl text-5xl font-medium leading-[0.94] tracking-[-0.07em] sm:text-7xl lg:text-[6.5rem]">
+              Meno rumore.<br />
+              <span class="text-[#b8f34a]">Più significato.</span>
+            </h2>
+          </div>
+          <div class="flex flex-col justify-end lg:pb-2">
+            <p class="max-w-lg text-lg leading-relaxed text-white/65 sm:text-xl">
+              Crediamo nelle idee semplici, curate fino all'ultimo dettaglio. Uniamo strategia e sensibilità visiva per costruire esperienze digitali che parlano davvero alle persone.
+            </p>
+            <div class="mt-10 flex gap-10 border-t border-white/20 pt-6">
+              <div><p class="font-['Space_Grotesk'] text-3xl tracking-[-0.06em]">12<span class="text-[#b8f34a]">+</span></p><p class="mt-1 text-[10px] uppercase tracking-[0.18em] text-white/45">anni di idee</p></div>
+              <div><p class="font-['Space_Grotesk'] text-3xl tracking-[-0.06em]">04</p><p class="mt-1 text-[10px] uppercase tracking-[0.18em] text-white/45">menti creative</p></div>
+              <div><p class="font-['Space_Grotesk'] text-3xl tracking-[-0.06em]">∞</p><p class="mt-1 text-[10px] uppercase tracking-[0.18em] text-white/45">possibilità</p></div>
+            </div>
+          </div>
+        </div>
+
+        <div id="contact" class="mx-auto mt-24 max-w-[1440px] border-t border-white/20 pt-8 sm:mt-36 sm:pt-12">
+          <p class="mb-4 text-[10px] font-semibold uppercase tracking-[0.28em] text-white/50">Hai un'idea in mente?</p>
+          <a href="mailto:ciao@formastudio.it" class="group inline-flex flex-col gap-3 sm:flex-row sm:items-end sm:gap-6">
+            <span class="text-5xl font-medium leading-none tracking-[-0.08em] transition-colors duration-300 group-hover:text-[#b8f34a] sm:text-7xl lg:text-8xl">Facciamola<br class="sm:hidden" /> succedere.</span>
+            <span class="mb-1 flex h-12 w-12 items-center justify-center rounded-full bg-[#b8f34a] text-2xl text-[#171815] transition-transform duration-300 group-hover:translate-x-2 group-hover:-translate-y-2" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#171815] px-6 pb-8 text-[#f3f2ed] sm:px-10 lg:px-16">
+      <div class="mx-auto flex max-w-[1440px] flex-col gap-6 border-t border-white/20 pt-6 sm:flex-row sm:items-center sm:justify-between">
+        <a href="#home" class="w-fit font-['Space_Grotesk'] text-xl font-bold tracking-[-0.08em]">forma<span class="text-[#b8f34a]">.</span></a>
+        <p class="text-xs text-white/45">Studio creativo indipendente · Italia</p>
+        <div class="flex gap-5 text-xs text-white/65">
+          <a class="transition-colors hover:text-[#b8f34a]" href="mailto:ciao@formastudio.it">Email</a>
+          <a class="transition-colors hover:text-[#b8f34a]" href="#home">Torna su ↑</a>
+        </div>
+        <p class="text-[10px] text-white/35">© 2025 Forma Studio</p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/DrawSVGPlugin.min.js"></script>
+    <script>
+      // Il loader scompare tre secondi dopo il caricamento completo.
+      window.addEventListener("load", () => {
+        setTimeout(() => {
+          const loader = document.querySelector("#loader");
+          loader.classList.add("pointer-events-none", "opacity-0");
+          setTimeout(() => loader.remove(), 700);
+        }, 3000);
+      });
+
+      gsap.registerPlugin(ScrollTrigger, DrawSVGPlugin);
+
+      // La linea si disegna e si cancella seguendo lo scroll.
+      gsap.fromTo(
+        "#scroll-line",
+        { drawSVG: "0% 0%" },
+        {
+          drawSVG: "0% 100%",
+          ease: "none",
+          scrollTrigger: {
+            trigger: "#page-content",
+            start: "top top",
+            end: "bottom bottom",
+            scrub: 1,
+          },
+        }
+      );
+
+      // I titoli riappaiono con la stessa animazione a ogni rientro.
+      gsap.utils.toArray(".reveal-title").forEach((title) => {
+        gsap.fromTo(
+          title,
+          { y: 48, opacity: 0 },
+          {
+            y: 0,
+            opacity: 1,
+            duration: 0.85,
+            ease: "power3.out",
+            scrollTrigger: {
+              trigger: title,
+              start: "top 84%",
+              toggleActions: "play reverse play reverse",
+            },
+          }
+        );
+      });
+    </script>
+  </body>
+</html>
